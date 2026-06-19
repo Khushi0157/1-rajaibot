@@ -1,0 +1,44 @@
+﻿
+                <html xmlns:o='urn:schemas-microsoft-com:office:office'
+                      xmlns:w='urn:schemas-microsoft-com:office:word'
+                      xmlns='http://www.w3.org/TR/REC-html40'>
+                <head>
+                    <meta charset='utf-8'>
+                    <title>text-to-word</title>
+                    <style>
+                        
+                body{
+                    font-family: Arial, sans-serif;
+                    font-size: 14px;
+                    line-height: 1.6;
+                    padding: 20px;
+                }
+            
+                        
+                    </style>
+                </head>
+                <body>
+                    <p>#include &lt;iostream&gt;<br>#include &lt;string&gt;<br>#include &lt;algorithm&gt;</p>
+<p>using namespace std;</p>
+<p>int main() {<br>&nbsp; &nbsp; string input;</p>
+<p>&nbsp; &nbsp; cout &lt;&lt; "=====================================\n";<br>&nbsp; &nbsp; cout &lt;&lt; " &nbsp; &nbsp; &nbsp;Welcome to RajGuide AI\n";<br>&nbsp; &nbsp; cout &lt;&lt; " Intelligent Travel Assistant for Rajasthan\n";<br>&nbsp; &nbsp; cout &lt;&lt; "Type 'exit' to end the conversation.\n";<br>&nbsp; &nbsp; cout &lt;&lt; "=====================================\n";</p>
+<p>&nbsp; &nbsp; while (true) {<br>&nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "\nYou: ";<br>&nbsp; &nbsp; &nbsp; &nbsp; getline(cin, input);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; // Convert to lowercase<br>&nbsp; &nbsp; &nbsp; &nbsp; string query = input;<br>&nbsp; &nbsp; &nbsp; &nbsp; transform(query.begin(), query.end(), query.begin(), ::tolower);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; if (query == "exit") {<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "RajGuide AI: Thank you for visiting Rajasthan. Have a wonderful trip!\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; break;<br>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; else if (query.find("jaipur") != string::npos) {<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "RajGuide AI: Jaipur, the Pink City, is famous for Hawa Mahal, Amer Fort, City Palace, and Jantar Mantar.\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; else if (query.find("udaipur") != string::npos) {<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "RajGuide AI: Udaipur is known as the City of Lakes. Popular attractions include Lake Pichola, City Palace, and Fateh Sagar Lake.\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; else if (query.find("jaisalmer") != string::npos) {<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "RajGuide AI: Jaisalmer is famous for the Golden Fort, desert safari, and Sam Sand Dunes.\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; else if (query.find("food") != string::npos) {<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "RajGuide AI: Traditional Rajasthani dishes include Dal Baati Churma, Gatte ki Sabzi, Ker Sangri, and Ghevar.\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; else if (query.find("festival") != string::npos) {<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "RajGuide AI: Rajasthan celebrates Pushkar Fair, Teej Festival, Gangaur Festival, and Desert Festival.\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; else if (query.find("dance") != string::npos) {<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "RajGuide AI: Popular folk dances include Ghoomar, Kalbelia, Bhavai, and Chari dance.\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; else if (query.find("hotel") != string::npos) {<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "RajGuide AI: Rajasthan offers luxury heritage hotels, budget hotels, and resorts in major cities.\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; else if (query.find("transport") != string::npos) {<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "RajGuide AI: You can travel by buses, taxis, trains, and domestic flights within Rajasthan.\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; else if (query.find("weather") != string::npos) {<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "RajGuide AI: The best time to visit Rajasthan is from October to March when the weather is pleasant.\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; else if (query.find("language") != string::npos) {<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "RajGuide AI: Hindi and Rajasthani are widely spoken. English is commonly understood in tourist areas.\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; else if (query.find("shopping") != string::npos) {<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "RajGuide AI: Rajasthan is famous for handicrafts, jewelry, textiles, blue pottery, and leather products.\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; else if (query.find("itinerary") != string::npos) {<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "RajGuide AI: Suggested 5-day itinerary:\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "Day 1: Jaipur\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "Day 2: Ajmer and Pushkar\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "Day 3: Jodhpur\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "Day 4: Jaisalmer\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "Day 5: Udaipur\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; else {<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cout &lt;&lt; "RajGuide AI: Sorry, I couldn't understand your query. Please ask about tourist attractions, food, festivals, hotels, transportation, weather, languages, shopping, or itineraries.\n";<br>&nbsp; &nbsp; &nbsp; &nbsp; }<br>&nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; return 0;<br>}</p>
+                </body>
+                </html>
+            
